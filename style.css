@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+#table-list button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#table-list button.selected {
+  background-color: #27ae60;
+}
+
+#menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.menu-item {
+  background: #f9f9f9;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  width: 45%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.menu-item h3 {
+  margin: 5px 0;
+}
+
+.menu-item button {
+  background-color: #2ecc71;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.menu-item button:hover {
+  background-color: #27ae60;
+}
+
+#order-list {
+  list-style: none;
+  padding: 0;
+}
+
+#order-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background: #f2f2f2;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+
+#order-list button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#order-list button:hover {
+  background-color: #c0392b;
+}
+
+#tip-input {
+  width: 80px;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}

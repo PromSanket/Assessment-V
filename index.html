@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Order System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🍽️ Restaurant Order System</h1>
+
+    <!-- Table Booking -->
+    <section class="table-booking">
+      <h2>Step 1: Select a Table</h2>
+      <div id="table-list"></div>
+      <p id="selected-table">No table selected</p>
+    </section>
+
+    <!--Menu Display -->
+    <section class="menu">
+      <h2>Step 2: Menu</h2>
+      <div id="menu-list"></div>
+    </section>
+
+    <!--Order Cart -->
+    <section class="order">
+      <h2>Step 3: Your Order</h2>
+      <ul id="order-list"></ul>
+      <p><strong>Total Items:</strong> <span id="total-items">0</span></p>
+      <p><strong>Subtotal:</strong> ₹<span id="subtotal">0.00</span></p>
+      <p><strong>Tax (5%):</strong> ₹<span id="tax">0.00</span></p>
+      <p><strong>Tip (%):</strong> <input type="number" id="tip-input" placeholder="Enter tip %" min="0" value="0"></p>
+      <p><strong>Final Total:</strong> ₹<span id="final-total">0.00</span></p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
